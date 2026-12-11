@@ -614,8 +614,3 @@ Test your programs with ordinary inputs, boundary values, and special cases befo
 
 **Wishing you success and enjoyable coding!**
 
----
-
-## Acknowledgments
-
-Problems 2, 5, and 7 are adapted for the AUT Basic Programming course from Harvard University's CS50x 2026 Problem Set 1: [Cash](https://cs50.harvard.edu/x/psets/1/cash/), [Mario (More)](https://cs50.harvard.edu/x/psets/1/mario/more/), and [Credit](https://cs50.harvard.edu/x/psets/1/credit/). The wording, examples, input conventions, and implementation restrictions have been adapted for this course. These adapted sections are distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), consistent with the [CS50 course license](https://cs50.harvard.edu/x/license/). No affiliation or endorsement is implied. Illustrations are supplied separately; third-party image rights remain with their respective owners.
